@@ -3,8 +3,9 @@ from typing import List
 
 
 class OrderLine:
-    def __init__(self, sku: SKU, quantity: int):
-        sku = sku
+    def __init__(self, uid: str, sku: SKU, quantity: int):
+        self.uid = uid
+        self.sku = sku
         self.quantity = quantity
 
 
